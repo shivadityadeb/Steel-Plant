@@ -1,6 +1,6 @@
 # Steel Plant – What Drives Electricity Use?
 
-**Vishonika | Roll No. 26PGDM093 | FIIB – Data Analytics for Managers using Python**
+**Shivaditya Deb | Roll No. 26PGDM087 | FIIB – Data Analytics for Managers using Python**
 
 ## Case
 | | |
